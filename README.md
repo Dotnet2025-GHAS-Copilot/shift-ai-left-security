@@ -32,8 +32,8 @@ En esta charla exploraremos cómo combinar GitHub Copilot y GitHub Advanced Secu
 	2. Authentication -> Header -> JWT con agent
 	3. Appsettings
 	4. Other vulns
-	5. Lightweight: auto aprove, mode auto 
-	6. New options with Agents.md, custom instructions, chat modes...
+	5. 🆕 Lightweight: auto aprove, mode auto 
+	6. 🆕 New options with Agents.md, custom instructions, chat modes...
 
 
 

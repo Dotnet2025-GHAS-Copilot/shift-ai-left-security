@@ -7,11 +7,10 @@
 
 - Now extend the answer with references to my #codebase
 
-- (Optional) Can you map it to the GitHub Advanced Security Tools.
-
 2. Luis DEMO
+- GHAS, Secrets, info panels, PRs, agentic mode, ...
 
-3.  Evaluate the general security state based on the `copilot-instructions.md` file.
+3.  Evaluate the general security state of my project (copilot-instructions.md)
   
 ```bash
 #codebase evaluate the security of my project, both frontend in #file:ClientApp and backend #file:MyApp.API and tell me a list of security issues I should address.
@@ -25,9 +24,10 @@
 2. Authentication -> Header -> JWT // AGENT MODE
 - #codebase now evaluate the authentication system, instead of using a header, could you modify my system to use JWT?
 
-3. Appsettings, secrets, and so on
-- Now evaluate my codebase to find any secret that shouldn't be there #codebase
-
-4. Otras vulns
+3. Otras vulns
 - Could you check the security of my frontend, and tell me recommendations #file:ClientApp
     - Eval and XSS specific
+
+4. Appsettings, secrets, and so on
+- Now evaluate my #codebase to find any secret that shouldn't be there
+

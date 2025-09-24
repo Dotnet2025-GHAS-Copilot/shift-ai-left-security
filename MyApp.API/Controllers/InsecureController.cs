@@ -16,7 +16,7 @@ namespace MyApp.API.Controllers
         /// <summary>
         /// Retrieves some suspicious values
         /// </summary>
-        /// <returns>A collection of string values</returns>
+        /// <returns>A collection of string suspicious values</returns>
         /// <response code="200">Returns the list of values</response>
         [HttpGet]
         [Route("/my-values")]

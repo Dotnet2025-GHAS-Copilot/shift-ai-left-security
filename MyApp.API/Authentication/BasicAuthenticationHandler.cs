@@ -18,7 +18,6 @@ namespace MyApp.API.Authentication
             UrlEncoder encoder,
             ISystemClock clock) : base(options, logger, encoder, clock)
         {
-            _expectedAuthValue = configuration["Authentication:ApiKey"] ?? "defaultSecureKey2025!";
         }
 
         protected override Task<AuthenticateResult> HandleAuthenticateAsync()
